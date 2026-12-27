@@ -474,6 +474,8 @@ export const it: Record<MessageKey, string> = {
   'container.addGroup': "Aggiungi gruppo",
   "auth.signIn": "Accedi",
   "auth.signInIntro": "Usi il Suo account Catlyn per continuare.",
+  "auth.welcome": "Bentornato 👋",
+  "auth.rights": "Tutti i diritti riservati.",
   "auth.username": "Nome utente",
   "auth.password": "Password",
   "auth.showPassword": "Mostra password",
